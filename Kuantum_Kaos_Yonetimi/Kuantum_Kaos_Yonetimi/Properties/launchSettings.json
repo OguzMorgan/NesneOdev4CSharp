@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Kuantum_Kaos_Yonetimi": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
